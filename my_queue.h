@@ -220,6 +220,12 @@
     {                                                                              \
         q->head = 0;                                                               \
         q->len = 0;                                                                \
+    }                                                                              \
+                                                                                   \
+    /* Checks if a queue contains any items */                                     \
+    static inline bool Name##_is_empty(Name *q)                                    \
+    {                                                                              \
+        return q->len == 0;                                                        \
     }
 
 #endif
