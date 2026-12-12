@@ -223,6 +223,7 @@
     }                                                                              \
                                                                                    \
     /* Checks if a queue contains any items */                                     \
+    // TODO:make a teste \
     static inline bool Name##_is_empty(Name *q)                                    \
     {                                                                              \
         return q->len == 0;                                                        \
