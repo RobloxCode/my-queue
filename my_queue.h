@@ -1,4 +1,7 @@
 /*
+ *
+ * TODO: Have to put all of these data structures in one repo
+ *
  * my_queue.h - generic FIFO queue (growable ring buffer) for C, built with macros.
  *
  * Usage:
@@ -223,7 +226,6 @@
     }                                                                              \
                                                                                    \
     /* Checks if a queue contains any items */                                     \
-    // TODO:make a teste \
     static inline bool Name##_is_empty(Name *q)                                    \
     {                                                                              \
         return q->len == 0;                                                        \
